@@ -4,6 +4,7 @@ Welcome to the Xanadu BMS-Firmware RoadMap Checklist!
 -  Implement Ah and Wh counter
 -  Store state variables in SD card state logging, and read state variables during start up (Cycle count, SoH, SoC, Ah, Wh counters)
 -  Internal resistance measurement algorithm
+-  Add calculation of coulombic efficiency, to check battery health
 -  Implement equivalent cirucit model representation
 -  Implement SoC with EKF
 -  Range Remaining and Estimation of time remaining 
